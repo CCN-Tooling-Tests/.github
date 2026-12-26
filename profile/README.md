@@ -9,6 +9,7 @@ AI behaviors and agentic management of various artificial intelligence providers
 
 ## Publications
 
+- [Christmas Vibezz](https://christmas-vibezz.netlify.app)
 - [CLI-Strike](https://cli-strike.netlify.app)
 - [May May Man 3000](https://may-may-man-3000.netlify.app)
 
