@@ -2,8 +2,8 @@
 
 Isolated environment for AI, automation, and web-stack tests.
 
-Stack combinations and gamification shall explore web possibilities,
-AI behaviors and agentic management of various artificial intelligence providers and models.
+Stack combinations and gamification to explore web possibilities,
+AI behaviors and agentic management of various providers and models.
 
 ---
 
@@ -17,8 +17,5 @@ AI behaviors and agentic management of various artificial intelligence providers
 
 ## Disclaimer
 
-For personal use and internal demonstrations only.
-Not intended for broader use or fully open-source distribution.
+> For personal use and internal demonstrations only.
 
-> [!WARNING]
-> Use at your own discretion and risk.
