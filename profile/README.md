@@ -17,6 +17,7 @@ utilizing various AI services, models, and methods to orchestrate and guardrail 
 
 ### Stacks
 
+- [Voice checklist](https://ccn-gamified-voice-checklist.lovable.app)
 - [DnD Map](https://ccn-test-dnd-dm-map.lovable.app)
 
 ---
