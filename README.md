@@ -1,4 +1,4 @@
 # CCN – Tooling & Testing
 
-[Refer to profile](https://github.com/CCN-Tooling-Tests)
+See [Profile](https://github.com/CCN-Tooling-Tests)
 
