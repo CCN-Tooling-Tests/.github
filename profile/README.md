@@ -1,14 +1,16 @@
-# CCN – Tooling & Testing
+# AI Apps & Stack Explorations
 
-Collection of AI-powered projects, tools, and technical experiments featuring live demonstrations.
+AI-powered projects, tools, and technical experiments with live demonstrations.
 
-The focus is on exploration and rapid prototyping – exploring what's possible behind the scenes,
-utilizing various AI services, models, and methods to orchestrate and guardrail creations.
+Here I explore what's possible via rapid prototyping. My focus is on micro apps and not-so-serious game development.
+
+Behind the scenes, these utilize various AI services and methods to orchestrate and guardrail creations.
+The stacks explore different web technologies and APIs with practical real-world examples.
 
 ---
 
-## Disclaimer
+## Notes
 
-For personal use only.
+Crafted for demonstration purposes. Enjoy fiddling with the results!
 
-Enjoy exploring these demos!
+`><(((º>`
