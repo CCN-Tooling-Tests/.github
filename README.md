@@ -1,4 +1,4 @@
-# CCN – Tooling & Testing
+# Profile
 
-See [Profile](https://github.com/CCN-Tooling-Tests)
+See [README](profile/README.md)
 
