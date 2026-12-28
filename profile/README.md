@@ -7,21 +7,6 @@ utilizing various AI services, models, and methods to orchestrate and guardrail 
 
 ---
 
-## Publications
-
-### Games
-
-- [Christmas Vibezz](https://christmas-vibezz.netlify.app)
-- [CLI-Strike](https://cli-strike.netlify.app)
-- [May May Man 3000](https://may-may-man-3000.netlify.app)
-
-### Stacks
-
-- [Voice checklist](https://ccn-gamified-voice-checklist.lovable.app)
-- [DnD Map](https://ccn-test-dnd-dm-map.lovable.app)
-
----
-
 ## Disclaimer
 
 For personal use only.
